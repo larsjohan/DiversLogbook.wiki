@@ -3,4 +3,4 @@
 ## Contents
 
 - [Home](https://github.com/larsjohan/DiversLogbook/wiki)
-- [Code standards](https://github.com/larsjohan/DiversLogbook/wiki/codeStandard)
+- [Code standards](https://github.com/larsjohan/DiversLogbook/wiki/Code-Standards)
