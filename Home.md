@@ -6,6 +6,7 @@ This application was developed by Lars Johan Nybø, Jaran Godejord and Linn-Hege
 
 * Simplify the planning and logging process for a diver.
 * Give a dive guard an interface for keeping track of divers.
+* Manage all user and location data in Firebase.
 
 With our application the diver can keep records of his/her dives on their mobile device. They can also specify in settings how many dives they really have, language, dive table and the rescue time. The planning process is also a lot easier and faster than writing on paper. It is also likely that the data will be more precise since every user is forced to fill in the exact same form. The dive planning is set in the 'Plan' tab.
 
