@@ -14,7 +14,9 @@ Another aspect we though was quite challenging to begin with was how the user wo
 
 Furthermore, some time was also spent on defining inutitive icons for several of the input fields. We wanted to make sure the user knew when their input was valid or not even before they pressed the "create plan" button. We added dynamic icons for the choosing of dive buddy, surface guard, location and security stops.
 
-Moreover, these
+Something else to manage was the completion of a dive log. After the user had created the plan, the user also needed to log additional information after the actual dive. This was solved by making the PlanFragment look for unfinished logs in the database for the logged in user. If the application found an unfinished log, the FinishPlanActivity started up. This activity told the user to inform about current in the water, the actual dive depth, the tank pressure and notes if the diver had something else to report.
+
+Moreover, these updates would have to be syncroniced with the database the group used in Firebase. This was solved by using the observer pattern. This is discussed in more detail in the section about the database.
 
 ## Manage divers
 
