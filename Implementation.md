@@ -20,6 +20,8 @@ Moreover, these updates would have to be syncroniced with the database the group
 
 ## Manage divers
 
+## Log
+
 ## Settings
 
 ## Database
