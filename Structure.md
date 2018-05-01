@@ -2,7 +2,7 @@
 
 The application is structured in the way that made most sense to this group based on the implemented functionality:
 
-* Project root
+* **Project root**
     * **activities**: contains all general activities.
     * **adapters**: defines custom made adapters.
     * **exceptions**: contains dedicated classes for managing exceptions.
