@@ -11,9 +11,9 @@ The application is structured in the way that made most sense to this group base
     * **tasks**: contains tasks used in the project, like asynchronous downloading of Google-profile images.
     * **utils**: contains utilities like: observer, database, cache, settingshandler, divetable and globals.
 
-* General values, drawables, layout is stored under the default resource package. We've added some extra folder inside this that includes:
-** a menu folder containing a custom menu for the cog-wheel preference button.
-** a xml folder containing the preferences.xml file used in the SettingsFragment
+** General** values, drawables, layout is stored under the default resource package. We've added some extra folder inside this that includes:
+* ** a menu folder containing a custom menu for the cog-wheel preference button.
+* ** a xml folder containing the preferences.xml file used in the SettingsFragment
 
 ## Class diagram
 
