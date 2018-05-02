@@ -2,7 +2,7 @@
 
 ## About
 
-This application was developed by Lars Johan Nybø, Jaran Godejord and Linn-Hege Kristensen. Our application's main goals are to: 
+Our application's main goals are to: 
 
 * Simplify the planning and logging process for a diver.
 * Give a dive guard an interface for keeping track of divers.
