@@ -17,6 +17,6 @@ In addition there is a 'Profile' tab and a 'Log' tab. The profile tab displays t
 ## Contents
 
 - [Home](https://github.com/larsjohan/DiversLogbook/wiki)
-- [Code standards](https://github.com/larsjohan/DiversLogbook/wiki/Code-Standards)
+- [Requirements]https://github.com/larsjohan/DiversLogbook/wiki/Requirements
 - [Structure](https://github.com/larsjohan/DiversLogbook/wiki/Structure)
 - [Implementation](https://github.com/larsjohan/DiversLogbook/wiki/Implementation)
