@@ -8,8 +8,8 @@ The application is structured in the way that made most sense to this group base
     * **exceptions**: contains dedicated classes for managing exceptions.
     * **fragments**: contains all fragments that is connected to the navigation bar.
     * **models**: defines database entities.
-    * **tasks**: 
-    * **utils**
+    * **tasks**: contains tasks used in the project, like asynchronous downloading of Google-profile images.
+    * **utils**: contains utilities like: observer, database, cache, settingshandler, divetable and globals.
 
 ## Class diagram
 
