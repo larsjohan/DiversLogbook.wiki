@@ -20,6 +20,12 @@ Something else to manage was the completion of a dive log. After the user had cr
 Moreover, these updates would have to be syncroniced with the database the group used in Firebase. This was solved by using the observer pattern. This is discussed in more detail in the section about the database.
 
 ## Manage divers
+Lars Johan Nybø made this functionality. Unfortunately, it was not completely finished, due to time constraints. 
+This tab is mainly used when the users role is a 'dive guard'. When this tab is opened, all divers that has planned a dive with this person as a dive-guard, will show up, and the user is presented with the options to start the timer for each diver. When the timer is started, a live countdown for that diver is started, and the start-button is converted to a stop-button. 
+
+When the stop-button is pressed, the user is presented with a dialog asking to confirm that the he/she wants to stop the timer (and thus finishing the dive) and push the time-information to the database.
+
+Unfortunately, there is a bug with the database-listeners (they are not firing when they should), so that the information is not updated in the database, but the values are calculated.
 
 ## Log history
 This task was assigned to Jaran. The task involved primarily calculating data and structuring a display for the User Interface. There is a total of 22 fields that is output on the screen. Most of the time was used in figuring out a way to display all this information in a structured and systematic way and calculating the various outputs. 
@@ -40,6 +46,7 @@ The PreferenceFragment updates the preferences automatically when a new preferen
 * Log out
 
 ## Database
+Lars Johan worked a lot on the implementation of the Database. The application uses a Firebase RealtimeDatabase as backend, and this is implemented using an abstract class: "Database.java", where all the functionality for database interaction is defined. All members and functions in this class has been defined as static, so that the database is accessible from anywhere in the application.
 
 ## Tests
 The creation of a new DiveLog didn't really need any particular testing, but we added some anyway.
