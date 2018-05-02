@@ -3,7 +3,7 @@
 This section explains the implemented functionality in more detail.
 
 ## Profile
-This page shows the information about the logged in user. When the user is logged in with a Google-account, the picture linked to the account should be displayed together with some other information linked to their account. This icludes Email, phone etc. (If there is any, of course).
+This page shows the information about the logged in user. When the user is logged in with a Google-account, the picture linked to the account should be displayed together with some other information linked to their account. This includes Email, phone etc. (If there is any, of course).
 
 ## New plan
 
