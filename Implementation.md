@@ -21,8 +21,22 @@ Moreover, these updates would have to be syncroniced with the database the group
 ## Manage divers
 
 ## Log history
+This task was assigned to Jaran. The task involved primarily calculating data and structuring a display for the User Interface. There is a total of 22 fields that is output on the screen. Most of the time was used in figuring out a way to display all this information in a structured and systematic way and calculating the various outputs. 
+
+The Log tab is primarily a Fragment and in this fragment (the LogFragment.java file) the code is mostly about editing the layout; adding a ListView, using a custom ListViewAdapter, adding onClick functionality to the ListView and retrieving the dive logs from the database so they could be displayed in the list.
+
+DisplayLogActivity.java is the file in which most time has been spent. Here all the non static text displayed is set programatically. It's in this file all the calculations happen; Saturation, actual dive time and used tank pressure is calculated. Saturation is clearly the most complex calculation as this involves dive table (using PADI_METRIC currently) and using previous dives' saturation in the calculation of new ones. There is a function getPreviousDiveSaturation that gets previous dives' saturation recursively while the previous dive is less than 24 hours ago.
+
 
 ## Settings
+We are using the Android PreferenceFragment for Settings in the application. This fragment is opened from the toolbar and should thus be accessible from any screen in the application with the exception of modals. 
+The PreferenceFragment updates the preferences automatically when a new preference is set or selected. We also specify that the default preferences set in preferences.xml is set for the user when the app is first opened - so the preferences should in theory never be empty. The preferences in the SettingsFragment is as follows:
+* Language
+* Measurement Units
+* Dive start number
+* Rescue buffer time
+* Dive table
+* Log out
 
 ## Database
 
