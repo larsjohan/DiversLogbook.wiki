@@ -41,6 +41,7 @@ The PreferenceFragment updates the preferences automatically when a new preferen
 ## Database
 
 ## Tests
+The creation of a new DiveLog didn't really need any particular testing, but we added some anyway.
 
 ### DisplayLogActivity
 This file has not been tested. This is due to errors we encountered when we attempted to Mock and test an abstract class using Mockito. After a lot of googling and looking at Stackoverflow, we learned that mocking abstract classes was not possible with the version of Mockito we were using. So we tried to change to the newest version of Mockito and the test ran without any issues, however.. We learned that the Whitebox we used for almost every other test now failed due to it being deprecated in the new version. Therefore, we made the decision to continue using the older version and exclude the test for this file. The method we primarily were testing was getPreviousDiveSaturation due to the complexity this method involves. Because of the lack of test for this method we explain the thought-process of the test here:
