@@ -16,6 +16,6 @@ The application is structured in the way that made most sense to this group base
 * a xml folder containing the preferences.xml file used in the SettingsFragment
 
 ## Class diagram
-This diagram displays an overview of all classes used in this project without the relations between them. They are however sorted into their correct packages.
+This diagram displays an overview of all classes used in this project without the relations between them. They are however sorted into their respective packages. Use the zoom in the brower to see the details.
 
 ![Class diagram](https://github.com/larsjohan/DiversLogbook/blob/master/images/classdiagram.png)
