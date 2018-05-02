@@ -7,9 +7,9 @@ The application is structured in the way that made most sense to this group base
     * **adapters**: defines custom made adapters.
     * **exceptions**: contains dedicated classes for managing exceptions.
     * **fragments**: contains all fragments that is connected to the navigation bar.
-    * **model**: defines database entities.
-    * **task**:
-    * **util**
+    * **models**: defines database entities.
+    * **tasks**: 
+    * **utils**
 
 ## Class diagram
 
