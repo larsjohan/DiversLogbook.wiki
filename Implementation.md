@@ -41,3 +41,9 @@ The PreferenceFragment updates the preferences automatically when a new preferen
 ## Database
 
 ## Tests
+
+### DisplayLogActivity
+This file has not been tested. This is due to errors we encountered when we attempted to Mock and test an abstract class using Mockito. After a lot of googling and looking at Stackoverflow, we learned that mocking abstract classes was not possible with the version of Mockito we were using. So we tried to change to the newest version of Mockito and the test ran without any issues, however.. We learned that the Whitebox we used for almost every other test now failed due to it being deprecated in the new version. Therefore, we made the decision to continue using the older version and exclude the test for this file. The method we primarily were testing was getPreviousDiveSaturation due to the complexity this method involves. Because of the lack of test for this method we explain the thought-process of the test here:
+1. Create a list of 3 new DiveLog's and set their timeSinceLastDive to be hours: 25, 5, 0 (current dive). And also adding the other necessary data needed to calculate Saturation: actualDepth, actualDiveTime.
+2. Then create an instance of DiveTable using a specific table. (Ex: PADI_METRIC).
+3. Then assert saturation result equal to a value we calculated by hand using a real life dive table and the same values for actual depth and actual dive time.
