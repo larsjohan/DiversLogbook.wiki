@@ -19,4 +19,5 @@ In addition there is a 'Profile' tab and a 'Log' tab. The profile tab displays t
 - [Home](https://github.com/larsjohan/DiversLogbook/wiki)
 - [Requirements](https://github.com/larsjohan/DiversLogbook/wiki/Requirements)
 - [Structure](https://github.com/larsjohan/DiversLogbook/wiki/Structure)
+- [Process](https://github.com/larsjohan/DiversLogbook/wiki/Process)
 - [Implementation](https://github.com/larsjohan/DiversLogbook/wiki/Implementation)
